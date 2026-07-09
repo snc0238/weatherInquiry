@@ -1,0 +1,5 @@
+List of devices attached
+eceff4af               device product:chiron model:Mi_MIX_2 device:chiron transport_id:2433
+emulator-5554          offline transport_id:2426
+
+error: more than one device/emulator

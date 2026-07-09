@@ -1,0 +1,32 @@
+# Obfuscation rules for EasyDict HarmonyOS
+# Keep all entry classes
+-keep
+./entry/src/main/ets/entryability/EntryAbility.ets
+
+# Keep widget abilities
+-keep
+./entry/src/main/ets/widget/QuickSearchFormAbility.ets
+-keep
+./entry/src/main/ets/widget/DaySentenceFormAbility.ets
+
+# Keep data model property names (used by JSON.parse)
+-keep-property-name
+ehResponse
+heResponse
+collinsResponse
+eeDictionaryResponse
+bilingualSentencesResponse
+authSentenceResponse
+antoResponse
+synoResponse
+thesaurusResponse
+relWordResponse
+phrsResponse
+examTypeResponse
+inflectionResponse
+webTransResponse
+specialResponse
+etymResponse
+baikeDigest
+typoResponse
+lanMatchResponse

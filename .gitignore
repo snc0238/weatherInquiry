@@ -1,0 +1,18 @@
+# HarmonyOS Build Output
+build/
+.hvigor/
+node_modules/
+oh_modules/
+.cxx/
+
+# IDE
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Obfuscation
+**/obfuscation/
+**/sourceMaps/

@@ -1,0 +1,280 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "易词典 - 简洁高效的英语词典应用"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "易词典主程序"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "易词典"
+    },
+    {
+      "name": "QuickSearchFormAbility_label",
+      "value": "快速查词"
+    },
+    {
+      "name": "QuickSearchFormAbility_desc",
+      "value": "快速查词桌面卡片"
+    },
+    {
+      "name": "DaySentenceFormAbility_label",
+      "value": "每日一句"
+    },
+    {
+      "name": "DaySentenceFormAbility_desc",
+      "value": "每日一句桌面卡片"
+    },
+    {
+      "name": "internet_reason",
+      "value": "用于在线查词、获取每日一句等网络功能"
+    },
+    {
+      "name": "microphone_reason",
+      "value": "用于语音输入查词"
+    },
+    {
+      "name": "wifi_reason",
+      "value": "用于检查网络状态"
+    },
+    {
+      "name": "tab_jm",
+      "value": "简明"
+    },
+    {
+      "name": "tab_collins",
+      "value": "柯林斯"
+    },
+    {
+      "name": "tab_ee",
+      "value": "英英"
+    },
+    {
+      "name": "search_hint",
+      "value": "输入单词或短语..."
+    },
+    {
+      "name": "no_result",
+      "value": "未找到结果"
+    },
+    {
+      "name": "loading",
+      "value": "加载中..."
+    },
+    {
+      "name": "load_failed",
+      "value": "加载失败，点击重试"
+    },
+    {
+      "name": "collect",
+      "value": "收藏"
+    },
+    {
+      "name": "collected",
+      "value": "已收藏"
+    },
+    {
+      "name": "word_book",
+      "value": "单词本"
+    },
+    {
+      "name": "word_list",
+      "value": "背单词"
+    },
+    {
+      "name": "daily_sentence",
+      "value": "每日一句"
+    },
+    {
+      "name": "grammar_check",
+      "value": "语法检查"
+    },
+    {
+      "name": "settings",
+      "value": "设置"
+    },
+    {
+      "name": "about",
+      "value": "关于"
+    },
+    {
+      "name": "clear_history",
+      "value": "清除历史记录"
+    },
+    {
+      "name": "clear_cache",
+      "value": "清除缓存"
+    },
+    {
+      "name": "dark_mode",
+      "value": "深色模式"
+    },
+    {
+      "name": "follow_system",
+      "value": "跟随系统"
+    },
+    {
+      "name": "always_light",
+      "value": "浅色"
+    },
+    {
+      "name": "always_dark",
+      "value": "深色"
+    },
+    {
+      "name": "voice_setting",
+      "value": "发音设置"
+    },
+    {
+      "name": "british",
+      "value": "英式发音"
+    },
+    {
+      "name": "american",
+      "value": "美式发音"
+    },
+    {
+      "name": "quick_search",
+      "value": "快速查词"
+    },
+    {
+      "name": "app_browser",
+      "value": "应用内浏览器"
+    },
+    {
+      "name": "dict_card_setting",
+      "value": "词典卡片设置"
+    },
+    {
+      "name": "welcome_screen_setting",
+      "value": "首页设置"
+    },
+    {
+      "name": "app_update",
+      "value": "检查更新"
+    },
+    {
+      "name": "theme_color",
+      "value": "主题颜色"
+    },
+    {
+      "name": "copy",
+      "value": "复制"
+    },
+    {
+      "name": "share",
+      "value": "分享"
+    },
+    {
+      "name": "delete",
+      "value": "删除"
+    },
+    {
+      "name": "cancel",
+      "value": "取消"
+    },
+    {
+      "name": "confirm",
+      "value": "确定"
+    },
+    {
+      "name": "save",
+      "value": "保存"
+    },
+    {
+      "name": "edit",
+      "value": "编辑"
+    },
+    {
+      "name": "done",
+      "value": "完成"
+    },
+    {
+      "name": "back",
+      "value": "返回"
+    },
+    {
+      "name": "retry",
+      "value": "重试"
+    },
+    {
+      "name": "no_data",
+      "value": "暂无数据"
+    },
+    {
+      "name": "add_word_book",
+      "value": "新建单词本"
+    },
+    {
+      "name": "rename",
+      "value": "重命名"
+    },
+    {
+      "name": "move_to",
+      "value": "移动到"
+    },
+    {
+      "name": "select_all",
+      "value": "全选"
+    },
+    {
+      "name": "deselect_all",
+      "value": "取消全选"
+    },
+    {
+      "name": "delete_selected",
+      "value": "删除选中"
+    },
+    {
+      "name": "blng_sents",
+      "value": "双语例句"
+    },
+    {
+      "name": "auth_sents",
+      "value": "权威例句"
+    },
+    {
+      "name": "syno_anto",
+      "value": "同反义词"
+    },
+    {
+      "name": "rel_word",
+      "value": "同根词"
+    },
+    {
+      "name": "phrase",
+      "value": "词组短语"
+    },
+    {
+      "name": "web_trans",
+      "value": "网络释义"
+    },
+    {
+      "name": "special_trans",
+      "value": "专业释义"
+    },
+    {
+      "name": "etymology",
+      "value": "词源"
+    },
+    {
+      "name": "baike",
+      "value": "百科"
+    },
+    {
+      "name": "pic_dict",
+      "value": "图片词典"
+    },
+    {
+      "name": "exam_type",
+      "value": "考试类型"
+    },
+    {
+      "name": "inflection",
+      "value": "词形变化"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "color": [
+    {
+      "name": "color_bg_primary",
+      "value": "#121212"
+    },
+    {
+      "name": "color_bg_secondary",
+      "value": "#1E1E1E"
+    },
+    {
+      "name": "color_text_primary",
+      "value": "#E0E0E0"
+    },
+    {
+      "name": "color_text_secondary",
+      "value": "#9E9E9E"
+    },
+    {
+      "name": "color_text_hint",
+      "value": "#616161"
+    },
+    {
+      "name": "color_divider",
+      "value": "#2C2C2C"
+    },
+    {
+      "name": "color_card_bg",
+      "value": "#1E1E1E"
+    }
+  ]
+}

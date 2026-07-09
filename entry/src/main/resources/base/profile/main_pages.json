@@ -1,0 +1,17 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/DictPage",
+    "pages/GrammarCheckPage",
+    "pages/WordBookPage",
+    "pages/WordListPage",
+    "pages/DaySentencePage",
+    "pages/SettingsPage",
+    "pages/WebPage",
+    "pages/QuickSearchPage",
+    "pages/BugHandlerPage",
+    "pages/WelcomeScreenPage",
+    "pages/DictCardPage",
+    "pages/AboutPage"
+  ]
+}
