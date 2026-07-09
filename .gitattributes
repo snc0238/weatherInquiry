@@ -1,0 +1,15 @@
+# GitHub Linguist overrides — make language stats reflect the actual project
+#
+# ArkTS source files use the .ets extension, which Linguist does not detect by
+# default (so all the real app code was invisible). Count them as TypeScript.
+*.ets linguist-language=TypeScript
+*.ets linguist-detectable=true
+
+# Helper / build tooling — exclude from language statistics so it doesn't
+# dominate the breakdown (these are not part of the shipped app).
+*.bat linguist-vendored
+tools/decrypt_dict.py linguist-vendored
+signature/sign.py linguist-vendored
+
+# Signing material and prebuilt artifacts are not source code.
+signature/** linguist-vendored

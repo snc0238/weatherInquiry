@@ -86,11 +86,11 @@ struct AboutPage {
               .fillColor($r('app.color.color_text_hint'))
           }
           .width('100%').padding(16).alignItems(VerticalAlign.Center)
-          .onClick(() => { this.openLink('https://github.com/QX-Tao/EasyDict/releases') })
+          .onClick(() => { this.openLink('https://github.com/snc0238/EasyDict_HarmonyOS/releases') })
 
           // 开源仓库
-          this.LinkItem($r('app.media.ic_github'), '开源仓库', 'https://github.com/QX-Tao/EasyDict', true, () => {
-            this.openLink('https://github.com/QX-Tao/EasyDict')
+          this.LinkItem($r('app.media.ic_github'), '开源仓库', 'https://github.com/snc0238/EasyDict_HarmonyOS', true, () => {
+            this.openLink('https://github.com/snc0238/EasyDict_HarmonyOS')
           })
           // 图标素材
           this.LinkItem($r('app.media.ic_iconfont'), '图标素材', 'https://www.iconfont.cn', false, () => {
